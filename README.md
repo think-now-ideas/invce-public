@@ -4,7 +4,7 @@ Import. Convert. Export.
 
 Wandelt PDF-Rechnungen in ZUGFeRD-Rechnungen um. Alles läuft lokal in deinem Browser, deine Rechnungen verlassen deinen Rechner nicht.
 
-**[invce 1.3.0 herunterladen](https://github.com/think-now-ideas/invce-public/raw/main/invce.zip)** (vom 31.12.2026)
+**[invce 1.2.4 herunterladen](https://github.com/think-now-ideas/invce-public/raw/main/invce.zip)** (vom 31.12.2026)
 
 ## So geht es
 
@@ -18,7 +18,7 @@ invce prüft Pflichtangaben und Summen, ersetzt aber keine steuerliche Beratung.
 
 ## Änderungen
 
-### 1.3.0 (31.12.2026)
+### 1.2.4 (31.12.2026)
 
 - Hinweis, wenn invce nicht in Google Chrome oder Microsoft Edge geöffnet ist
 
