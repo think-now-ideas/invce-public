@@ -4,7 +4,7 @@ Import. Convert. Export.
 
 Wandelt PDF-Rechnungen in ZUGFeRD-Rechnungen um. Alles läuft lokal in deinem Browser, deine Rechnungen verlassen deinen Rechner nicht.
 
-**[invce 1.2.0 herunterladen](https://github.com/think-now-ideas/invce-public/raw/main/invce.zip)** (vom 31.12.2026)
+**[invce 1.2.1 herunterladen](https://github.com/think-now-ideas/invce-public/raw/main/invce.zip)** (vom 31.12.2026)
 
 ## So geht es
 
@@ -17,6 +17,11 @@ Für ein Update ersetzt du die alte `invce.html` durch die neue. Deine Rechnunge
 invce prüft Pflichtangaben und Summen, ersetzt aber keine steuerliche Beratung. Bitte kontrolliere jede Rechnung, bevor du sie verschickst.
 
 ## Änderungen
+
+### 1.2.1 (31.12.2026)
+
+- Eigene Nutzungslizenz: kostenlos nutzbar, privat und geschäftlich
+- Lizenz und Lizenztexte aller Bestandteile im Update-Fenster einsehbar
 
 ### 1.2.0 (31.12.2026)
 
@@ -35,6 +40,8 @@ invce prüft Pflichtangaben und Summen, ersetzt aber keine steuerliche Beratung.
 
 - Erste Fassung
 
-## Lizenzen
+## Lizenz
 
-invce enthält pdf-lib (MIT), PDF.js (Apache 2.0) und die Schrift Inter (SIL OFL 1.1). Die Lizenztexte stehen am Ende der HTML-Datei.
+© 2026 Christian Jurasz-Kischka, Darmstadt. invce ist kostenlos nutzbar, privat und geschäftlich. Verändern, Verkaufen und eigenes Weiterverbreiten sind nicht erlaubt, den Link zu dieser Seite darfst du gern teilen. Es gilt die [Nutzungslizenz](LIZENZ.md).
+
+invce enthält pdf-lib (MIT), PDF.js (Apache 2.0) und die Schrift Inter (SIL OFL 1.1). Für sie gelten ihre eigenen Lizenzen. Die Texte findest du in invce unter „Update“, „Lizenz anzeigen“.
