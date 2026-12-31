@@ -1,10 +1,11 @@
 # Nutzungslizenz für invce
 
 © 2026 Christian Jurasz-Kischka, Darmstadt, Deutschland. Alle Rechte vorbehalten, soweit sie hier nicht ausdrücklich eingeräumt werden.
+Kontakt: invce-info@think-now.de
 
 **1. Erlaubt.** Du darfst invce kostenlos nutzen, privat und geschäftlich, auf beliebig vielen Rechnern. Dafür darfst du Kopien und Sicherungskopien anlegen. Rechnungen, die du mit invce erstellst, gehören dir und dürfen ohne Einschränkung verwendet werden.
 
-**2. Nicht erlaubt.** Ohne schriftliche Zustimmung darfst du invce nicht verändern, nicht verkaufen oder vermieten und nicht selbst weiterverbreiten, auch nicht als Teil eines anderen Produkts. Den offiziellen Download-Link https://github.com/think-now-ideas/invce-public darfst du gern weitergeben. Rechte, die dir das Gesetz zwingend gewährt, bleiben unberührt.
+**2. Nicht erlaubt.** Ohne schriftliche Zustimmung (E-Mail genügt, Anfragen an invce-info@think-now.de) darfst du invce nicht verändern, nicht verkaufen oder vermieten und nicht selbst weiterverbreiten, auch nicht als Teil eines anderen Produkts. Den offiziellen Download-Link https://github.com/think-now-ideas/invce-public darfst du gern weitergeben. Rechte, die dir das Gesetz zwingend gewährt, bleiben unberührt.
 
 **3. Name und Logo.** Diese Lizenz gibt dir keine Rechte am Namen „invce“ und am Logo.
 
